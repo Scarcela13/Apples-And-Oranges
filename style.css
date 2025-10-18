@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    border-right: 100px solid black;
+    border-left: 100px solid black;
+    background: rgb(37, 37, 37);
+}
+#header { 
+    background: black;
+    color: white;
+    height: 100px;
+    font-family: "Bangers", system-ui;
+    text-align: center;
+    font-weight: 400;
+    padding: 5px;
+    font-size: 30px;
+}
+#header h3 {
+    margin-top: 30px;
+    letter-spacing: 3px;
+}
+.red {
+    color: rgb(240, 38, 38);
+}
+.orange {
+    color: rgb(236, 167, 39);
+}
+.gradient {
+    background: RGB(240, 38, 38);
+    background: linear-gradient(90deg, rgba(240, 38, 38, 1) 0%, rgba(236, 167, 39, 1) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+#PicturePF {
+    display: flex;
+    justify-content: center;
+    border-bottom: 15px solid black;
+}
+#content { 
+    width: 1500px;
+    padding: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    background: linear-gradient(90deg,rgb(65, 65, 65) 0%, rgb(22, 22, 22) 50%, rgb(37, 37, 37) 100%);
+    color: white;
+    flex: 1 0 auto; /* permite que o conteúdo cresça e empurre o rodapé para baixo */
+}
+#Letters {
+   border: 7px solid red;
+   width: 400px;
+   position: relative;
+   left: 75px;
+   padding: 5px;
+}
+#Letters h2{
+   font-size: 30px;
+   padding: 5px; 
+   position: relative;
+   left: 70px;
+   font-family: "Bangers", system-ui;
+   letter-spacing: 2px;
+}
+#about {
+    float: right;
+    width: 600px;
+    border: 6px solid orange;
+    padding: 10px;
+}
+#about h3 {
+    font-family: "Bangers", system-ui;
+    font-size: 25px;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+#about li {
+    list-style: none;
+    margin: 7px;
+}
+.band {
+    font-weight: bold;
+}
+.band:hover {
+    font-weight: bold;
+     background: RGB(240, 38, 38);
+      background: linear-gradient(90deg, rgba(240, 38, 38, 1) 0%, rgba(236, 167, 39, 1) 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+#Syd {
+    display: flex;
+    justify-content: center;
+}
+#rodape {
+    background: linear-gradient(90deg, rgba(240, 38, 38, 1) 0%, rgba(236, 167, 39, 1) 100%);
+    color: white;
+    width: 1642px;
+    height: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 18px 10px;
+    font-size: 20px;
+}
+#rodape li {
+    list-style: none;
+    text-align: center;
+    display: inline;
+    margin: 0px 100px;
+}
+li a {
+    color: white;
+    text-decoration: none;
+}
+li a:hover {  
+    color: black;
+    padding: 0;
+}
+
+
+
+
